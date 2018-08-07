@@ -9,4 +9,4 @@
 
 **[gRPC Support](https://github.com/TIBCOSoftware/mashling/wiki/gRPC-Support)**
 
-**[Push Notifiction](https://github.com/TIBCOSoftware/mashling/wiki/Push-Notifications)**
+**[Push Notifictions](https://github.com/TIBCOSoftware/mashling/wiki/Push-Notifications)**
