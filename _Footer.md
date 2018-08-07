@@ -1,1 +1,1 @@
-This Wiki is a work in progress. Stay tuned for more details.
+This Wiki is a work in progress. Stay tuned for more contents.
