@@ -1,7 +1,7 @@
 ## **Welcome to the Project Mashling wiki!**
 
 
-**[Mashling-as-a-Flogo-Action](https://github.com/TIBCOSoftware/mashling/wiki/Mashling-as-a-Flogo-Action)**
+**[Mashling-as-a-Flogo-Action](https://github.com/TIBCOSoftware/mashling/wiki/WIP---Mashling-as-a-Flogo-Action)**
 
 **[Consul Integration](https://github.com/TIBCOSoftware/mashling/wiki/Consul-Integration)**
 
