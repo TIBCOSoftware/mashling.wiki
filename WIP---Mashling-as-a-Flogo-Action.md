@@ -10,4 +10,4 @@ The goal is to give Flogo developers a simple yet elegant way to embed Mashling,
 
 
 ### Code
-Branch: https://github.com/TIBCOSoftware/mashling/tree/poc-mashling-action
+Branch: https://github.com/TIBCOSoftware/mashling/tree/feature-mashling-as-an-action
