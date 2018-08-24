@@ -1,5 +1,3 @@
-# Circuit Breaker mode 'd' or Smart Circuit Breaker
-
 The Smart Circuit Breaker algorithm determines the probability that a request should be blocked and not forwarded based on the success, failure, or being block of past requests. The overall architecture of the algorithm is an artificial neuron with time differences as the input. The weights are based on whether past requests were a success (1), failure (-1), or blocked (0). A circular buffer of past requests is maintained. Each entry of the circular buffer has a time stamp and a weight. The time differences are calculated first:
 
 ```
