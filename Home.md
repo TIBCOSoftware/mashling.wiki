@@ -10,3 +10,5 @@
 **[gRPC Support](https://github.com/TIBCOSoftware/mashling/wiki/gRPC-Support)**
 
 **[Push Notifictions](https://github.com/TIBCOSoftware/mashling/wiki/Push-Notifications)**
+
+**[Circuit Breaker mode 'd' or Smart Circuit Breaker](github.com/TIBCOSoftware/mashling/wiki/Circuit-Breaker-mode-'d'-or-Smart-Circuit-Breaker)
